@@ -1,0 +1,80 @@
+/* Service Page Styles */
+.services {
+    padding: 3rem;
+}
+
+/* Services Headline */
+.Headline h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #4a2c2a;
+    margin-bottom: 2rem;
+}
+
+/* Service Introduction */
+.Intro p {
+    font-size: 1.2rem;
+    text-align: center;
+    color: #555;
+    margin-bottom: 3rem;
+}
+
+/* Service Section */
+.service-section {
+    background-color: #f7e4d5;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2rem;
+    transition: all 0.3s ease;
+}
+
+.service-section h3 {
+    font-size: 2rem;
+    color: #a75737;
+    margin-bottom: 1rem;
+}
+
+.service-section p, .service-section ul {
+    font-size: 1.1rem;
+    color: #555;
+}
+
+.service-section ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.service-section ul li {
+    margin-bottom: 0.8rem;
+}
+
+.service-section ul li b {
+    font-weight: bold;
+}
+
+/* CTA Button */
+.cta-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.cta-button {
+    background-color: #f2e7d0;
+    color: #4a2c2a;
+    font-size: 1.2rem;
+    font-weight: bold;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+.cta-button:hover {
+    background-color: #a75737;
+    color: #fff;
+    transform: translateY(-3px);
+}

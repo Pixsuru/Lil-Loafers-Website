@@ -1,0 +1,90 @@
+h2 {
+    text-align: center;
+}
+
+.Intro{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 3rem auto;
+    width: 60%;
+}
+
+
+.Products{
+    display: flex;
+    flex-direction: row;
+    width: 60%;
+    justify-content: center;
+    align-items: center;
+    margin: 2rem auto;
+   
+}
+
+.Products h2{
+    text-align: start;
+}
+
+.Products2{
+    display: flex;
+    flex-direction: row-reverse;
+    width: 60%;
+    justify-content: center;
+    align-items: center;
+    margin: 2rem auto;
+   
+}
+
+.Products2 h2{
+    text-align: start;
+}
+
+.BestImages img{
+    width: auto;
+    height: 16rem;
+    margin: 1rem;
+}
+
+
+.Products2 .cta-button{
+    text-align: end;
+}
+
+
+.cta-container {
+    display: flex;
+    margin-top: 20px;
+  }
+  
+
+  /* Discount Offer Section */
+.discount-offer {
+    display: flex;
+    background-color: #f7e4d5;
+    width: 70%;
+   align-items: center;
+    justify-content: center;
+    margin: 4rem auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.offer-text{
+    text-align: center;
+    display: flex ;
+    flex-direction: column;
+    justify-content: center;
+    padding: 2rem;
+}
+.DiscountImage img{
+    width: 100%;
+    height: auto;
+}
+
+.swirl{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  margin: 0rem auto,
+
+}

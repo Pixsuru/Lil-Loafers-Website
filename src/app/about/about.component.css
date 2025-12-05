@@ -1,0 +1,147 @@
+/* General Styles */
+h2 {
+    text-align: center;
+}
+
+/* Company Info Section */
+.Intro {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 3rem auto;
+    width: 60%;
+    
+}
+
+.company-info {
+    flex: 1;
+}
+
+.company-image {
+    margin-left: 2rem;
+
+}
+
+.company-image img {
+    width: 17rem;
+    height: auto;
+    border-radius: 1rem;
+    border: #f2e7d0 0.5rem solid;
+    box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.2);
+    
+    
+}
+
+/* Team Section */
+.Team {
+    display: flex;
+    flex-direction: column;
+    width: 60%;
+    justify-content: center;
+    margin: 0rem auto;
+    background-color: #f7e4d5;
+    padding: 4rem;
+    
+}
+
+.cloud-border-top, .cloud-border-bottom {
+    width: 60%;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+.cloud-border-bottom {
+    rotate: 180deg;
+}
+
+.cloud-border-top svg, .cloud-border-bottom svg {
+    width: 100%;
+    height: auto;
+}
+
+
+.Team h2 {
+    text-align: start;
+    margin-bottom: 2rem;
+}
+
+.team-member {
+    display: flex;
+    align-items: center;
+}
+
+.team-img {
+    width: 8rem;
+    height: 8rem;
+    border-radius: 50%;
+    margin-right: 20px;
+    object-fit: cover;
+}
+
+.team-info h3 {
+    font-size: 1.5rem;
+}
+
+.team-info p {
+    font-size: 1.1rem;
+    margin-top: 0.5rem;
+}
+
+.swirl{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  margin: 0rem auto,
+
+}
+
+/* Mission Statement */
+.mission-statement {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: 3rem auto;
+    margin-top: 40px;
+    text-align: center;
+    width: 60%;
+}
+
+.mission-statement h2 {
+    font-size: 2rem;
+}
+
+.mission-statement p {
+    font-size: 1.2rem;
+    text-align: center;
+}
+
+/* CTA Button */
+.cta-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.cta-button {
+    background-color: #f2e7d0;
+    color: #4a2c2a;
+    font-size: 1.2rem;
+    font-weight: bold;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+.cta-button:hover {
+    background-color: #a75737;
+    color: #fff;
+    transform: translateY(-3px);
+}
+
+

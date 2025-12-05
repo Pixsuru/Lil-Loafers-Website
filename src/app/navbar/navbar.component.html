@@ -1,0 +1,26 @@
+<nav class="navbar">
+    <!-- Navbar Links -->
+    <div class="nav-links">
+      <a routerLink="/" class="nav-link">Home</a>
+      <a routerLink="/about" class="nav-link">About</a>
+      <a routerLink="/services" class="nav-link">Services</a>
+      <a routerLink="/products" class="nav-link">Products</a>
+      <a routerLink="/blog" class="nav-link">Blog</a>
+      <a routerLink="/contact" class="nav-link">Contact</a>
+      <a routerLink="/cart" class="nav-link cart-link">
+        🛒 Cart ({{ count$ | async }})
+      </a>
+    
+    </div>
+   
+    <!-- Title and Logo (Centered below the navbar) -->
+    <div class="logo-container">
+      <h1 class="title">Lil Loafers</h1>
+      <img src="assets/toast.png" alt="Lil Loafers Logo" class="logo">
+    </div>
+
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 200" preserveaspectratio="none" class="cloud-swirl">
+  <path d="M0,100 C300,200 600,0 900,100 C1200,200 1500,50 1800,100 L1800,200 L0,200 Z" fill="#f2d6ce"/>
+</svg>
+  </nav>
+  

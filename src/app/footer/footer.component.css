@@ -1,0 +1,115 @@
+.footer {
+  background-color: #d9b99f;
+  padding: 1rem 1rem;
+  text-align: center;
+  color: #4a2c2a;
+  border-top-left-radius: 2rem;
+  border-top-right-radius: 2rem;
+  box-shadow: 0px -3px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Footer Container */
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 900px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+/* Left Section: Logo & Bakery Name */
+.footer-left {
+  text-align: left;
+}
+
+.footer-logo {
+  width: 70px;
+  height: auto;
+  transition: transform 0.3s ease-in-out;
+}
+
+.footer-logo:hover {
+  transform: rotate(-5deg);
+}
+
+.footer-title {
+  font-size: 2rem;
+  font-weight: bold;
+  font-family: 'Pacifico', cursive;
+}
+
+.footer-tagline {
+  font-size: 1rem;
+  color: #a75737;
+  font-style: italic;
+}
+
+/* Middle Section: Links & Socials */
+.footer-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Navigation Links */
+.footer-links {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #4a2c2a;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #a75737;
+}
+
+/* Social Media Icons */
+.footer-socials a {
+  font-size: 1.5rem;
+  text-decoration: none;
+  color: #4a2c2a;
+  transition: transform 0.3s ease-in-out;
+  margin: 0 0.5rem;
+}
+
+.footer-socials a:hover {
+  transform: scale(1.2);
+  color: #a75737;
+}
+
+/* Bottom Section */
+.footer-bottom {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+  opacity: 0.8;
+  padding-top: 1rem;
+  text-align: center;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .footer-container {
+      flex-direction: column;
+      text-align: center;
+  }
+
+  .footer-left {
+      text-align: center;
+      margin-bottom: 1rem;
+  }
+
+  .footer-links {
+      flex-direction: column;
+      gap: 0.8rem;
+  }
+}

@@ -1,0 +1,15 @@
+<div class="product-container">
+    <div class="product" *ngFor="let product of products">
+      <img [src]="product.image" alt="{{ product.name }}">
+      <div class="p-text">
+      <h2>{{ product.name }}</h2>
+      <p>{{ product.description }}</p>
+      <p class="price"><b>Price: </b> <strong>R{{ product.price.toFixed(2) }}</strong></p>
+    </div>
+      <div class="p-buttons">
+      <button (click)="addToCart()">Add to Cart</button>
+      <button routerLink="/product-details/{{ product.id }}">View Details</button>
+    </div>
+    </div>
+  </div>
+  

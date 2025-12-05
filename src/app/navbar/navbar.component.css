@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+
+/* Navbar container */
+.navbar {
+  width: 100%;
+  background-color: #d9b99f;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  position: relative; /* Allow child elements to position themselves relative to this */
+  z-index: 2; /* Ensures the navbar stays above the cloud swirl */
+}
+
+/* Navbar links - flex to lay out in a row */
+.nav-links {
+  display: flex;
+  justify-content: space-evenly;
+  margin-bottom: 10px; 
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #4a2c2a;
+  background-color: #f2e7d0;
+  font-size: 1.1rem;
+  font-weight: 500;
+  padding: 1rem 1rem;
+  margin: 0.5rem;
+  border-radius: 30px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+.nav-link:hover {
+  background-color: #a75737;
+  color: #fff;
+  transform: translateY(-3px);
+}
+
+/* Title and Logo Container (Centered below the navbar) */
+.logo-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1rem;
+  z-index: 3;
+}
+
+/* Title Styling */
+.title {
+  font-size: 6rem;
+  font-weight: bold;
+  color: #4a2c2a;
+  font-family: "Pacifico", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* Logo Styling */
+.logo {
+  width: 13rem;
+  height: auto;
+}
+
+/* Cloud Swirl SVG Styling */
+.cloud-swirl {
+  position: absolute;
+  bottom: 0;
+  margin: -0.3rem;
+  padding: 0;
+  
+}
